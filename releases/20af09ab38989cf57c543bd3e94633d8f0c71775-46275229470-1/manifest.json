@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1",
+  "app": "badminton",
+  "global": "__sveltekit_1n6t30",
+  "start": "_app/immutable/entry/start.BadX7omQ.js",
+  "appEntry": "_app/immutable/entry/app.BW1CiYPH.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/entry/start.BadX7omQ.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/BzFWnlp-.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/U37bqfOx.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/CUvmouzx.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/entry/app.BW1CiYPH.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/NKUsFx1S.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/CGpFyHlK.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/TUz3stwi.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/Doj0UpDl.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/nodes/0.Ht9zFNDN.js",
+    "https://yissok.github.io/badminton-dist/releases/20af09ab38989cf57c543bd3e94633d8f0c71775-46275229470-1/_app/immutable/chunks/luHaFaG1.js"
+  ],
+  "social": {
+    "title": "Badminton",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
