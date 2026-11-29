@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1",
+  "app": "badminton",
+  "global": "__sveltekit_1fi7h5g",
+  "start": "_app/immutable/entry/start.UB46SVMg.js",
+  "appEntry": "_app/immutable/entry/app.HKRTwW9b.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/entry/start.UB46SVMg.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/BzFWnlp-.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/U37bqfOx.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/MivBL-4J.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/entry/app.HKRTwW9b.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/NKUsFx1S.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/CGpFyHlK.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/TUz3stwi.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/Doj0UpDl.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/nodes/0.Ht9zFNDN.js",
+    "https://yissok.github.io/badminton-dist/releases/b1032719d6f096974aa7588718768cecfd80e26b-46274649808-1/_app/immutable/chunks/luHaFaG1.js"
+  ],
+  "social": {
+    "title": "Badminton",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
